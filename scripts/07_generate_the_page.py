@@ -99,7 +99,7 @@ def build_the_page():
     )
     fig.text(
         L, 0.912,
-        "Portugal (vs. EU27)  ·  Greenhouse Gas Emissions in Mt CO₂e  ·  2005–2024 AC  ·  Executive Decision Page for Rui Mendes, CEO",
+        "Portugal (vs. EU27)  ·  Greenhouse Gas Emissions in Mt CO₂e  ·  2005–2024 AC  ·  Executive Decision Canvas for Rui Mendes, CEO",
         fontsize=10.2, color=GREY_DARK, ha="left", va="top",
     )
     fig.add_artist(Line2D([L, R], [0.878, 0.878], transform=fig.transFigure, color=CHARCOAL, linewidth=1.3))

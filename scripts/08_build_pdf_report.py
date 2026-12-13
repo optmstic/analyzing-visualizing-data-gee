@@ -6,7 +6,7 @@ publication-grade, Rui Mendes / IBCS-styled PDF:
 
 Features:
 - Bundled DejaVu Sans Unicode fonts (zero missing glyphs for CO₂, CH₄, −, →, €).
-- Dedicated IBCS Navy/White cover page with clean [Student Name — ID] placeholders.
+- Dedicated IBCS Navy/White cover page populated directly from the Markdown report.
 - Automatic Portrait A4 for chapters + dedicated Landscape A4 page for Chapter 5 ("The Page").
 - Running header + "Page X of Y" footer on all content pages.
 """
@@ -94,15 +94,15 @@ class NumberedCanvas(canvas.Canvas):
         # Top running header
         self.setFont("DejaVu", 7.8)
         self.setFillColor(GREY)
-        self.drawString(margin, h - 12.5 * mm, "Portugal's Decarbonisation Ledger (1990–2024)  ·  LusoTransição Capital, S.A.")
-        self.drawRightString(w - margin, h - 12.5 * mm, "NOVA IMS  ·  AVD 2026/2027")
+        self.drawString(margin, h - 12.5 * mm, "Portugal's Decarbonisation Ledger (1990–2024)")
+        self.drawRightString(w - margin, h - 12.5 * mm, "LusoTransição Capital, S.A.")
         self.setStrokeColor(GREY_LIGHT)
         self.setLineWidth(0.6)
         self.line(margin, h - 14.5 * mm, w - margin, h - 14.5 * mm)
 
         # Bottom running footer
         self.line(margin, 14.0 * mm, w - margin, 14.0 * mm)
-        self.drawString(margin, 9.5 * mm, "Prepared for Rui Mendes, CEO  ·  Source: Eurostat env_air_gge (02/06/2026)")
+        self.drawString(margin, 9.5 * mm, "Analyzing and Visualizing Data  ·  Source: Eurostat env_air_gge (02/06/2026)")
         self.drawRightString(w - margin, 9.5 * mm, f"Page {page_num} of {total_pages}")
         self.restoreState()
 
@@ -196,7 +196,7 @@ def build_pdf():
         PDF_PATH,
         pagesize=A4,
         title="Portugal's Decarbonisation Ledger (1990–2024)",
-        author="NOVA IMS AVD Project Group",
+        author="LusoTransição Capital, S.A.",
     )
 
     cover_frame = Frame(26 * mm, 22 * mm, pw - 44 * mm, ph - 44 * mm, id="cover")
@@ -211,58 +211,60 @@ def build_pdf():
 
     story = []
 
-    # --- COVER PAGE ---
-    story.append(Spacer(1, 18 * mm))
-    story.append(Paragraph("NOVA IMS  ·  ANALYZING AND VISUALIZING DATA (AVD 2026/2027)", styles["cover_kicker"]))
-    story.append(Paragraph(
-        "Portugal's Decarbonisation Ledger (1990–2024):<br/>Reallocating Transition Capital from Power to Transport and Non-CO₂",
-        styles["cover_title"],
-    ))
-    story.append(Paragraph(
-        "An IBCS-standardised, part-to-whole audit of Portugal's greenhouse gas inventory (Eurostat env_air_gge) prepared for CEO Rui Mendes.",
-        styles["cover_sub"],
-    ))
-    story.append(HRFlowable(width="100%", thickness=1.2, color=NAVY, spaceAfter=14))
+    # --- EXTRACT COVER CONTENT DIRECTLY FROM MARKDOWN ---
+    start_idx = next(i for i, ln in enumerate(lines) if ln.startswith("## Executive Summary"))
+    header_lines = lines[:start_idx]
+
+    h1_line = next((ln[2:].strip() for ln in header_lines if ln.startswith("# ")), "Portugal's Decarbonisation Ledger (1990–2024)")
+    if ": " in h1_line:
+        title_main, title_rest = h1_line.split(": ", 1)
+        cover_title_rl = f"{md_inline_to_rl(title_main)}:<br/>{md_inline_to_rl(title_rest)}"
+    else:
+        cover_title_rl = md_inline_to_rl(h1_line)
 
     meta_lines = [
-        "<b>Assigned Reader Persona:</b>  Rui Mendes (47-year-old CEO, former statutory auditor)",
-        "<b>Organisation Scenario:</b>  LusoTransição Capital, S.A. — €500M Portuguese Decarbonisation Mandate (2026–2030)",
-        "<b>Group Members:</b>  [Student Name 1 — ID]  ·  [Student Name 2 — ID]  ·  [Student Name 3 — ID]",
-        "<b>Primary Dataset:</b>  Eurostat env_air_gge (ESTAT:ENV_AIR_GGE 1.0), updated 02/06/2026 (1990–2024, kt / Mt CO₂e)",
-        "<b>Reproducibility:</b>  Python Star Schema + Executed Jupyter Notebook + Power BI DAX Blueprint",
+        md_inline_to_rl(ln.strip())
+        for ln in header_lines
+        if ln.strip() and not ln.strip().startswith("# ") and ln.strip() != "---"
     ]
+
+    big_idea_raw = next(
+        (ln.strip()[2:].strip() for ln in lines[start_idx:] if ln.strip().startswith("> ")),
+        "",
+    )
+
+    # --- COVER PAGE ---
+    story.append(Spacer(1, 18 * mm))
+    story.append(Paragraph("LUSOTRANSIÇÃO CAPITAL, S.A.  ·  EXECUTIVE REPORT", styles["cover_kicker"]))
+    story.append(Paragraph(cover_title_rl, styles["cover_title"]))
+    story.append(HRFlowable(width="100%", thickness=1.2, color=NAVY, spaceAfter=14))
+
     for m in meta_lines:
         story.append(Paragraph(m, styles["cover_meta"]))
 
     story.append(Spacer(1, 14 * mm))
 
-    # Big Idea Executive Callout Card on Cover
-    big_idea_p = Paragraph(
-        "<b>BIG IDEA (ONE SENTENCE)</b><br/><br/>"
-        "Because Portugal's coal phase-out has already delivered <b>61.4%</b> of its 2005–2024 gross emissions cut "
-        "(<b>−34.48 Mt CO₂e</b>), further national progress is now constrained by stalled <b>Domestic Transport "
-        "(35.2% of 2024 gross)</b>, elevated <b>non-CO₂ gases (29.7%, +9.8 pp above EU27)</b>, and <b>+7.42 Mt CO₂e</b> "
-        "of volatile land-use emissions and off-balance-sheet international bunkers — requiring <b>Rui Mendes</b> to "
-        "reallocate LusoTransição Capital's 2026–2030 mandate away from power generation toward fleet electrification, "
-        "landfill and agricultural methane abatement, and strict full-scope carbon accounting.",
-        styles["quote"],
-    )
-    bi_tbl = Table([[big_idea_p]], colWidths=[pw - 44 * mm])
-    bi_tbl.setStyle(TableStyle([
-        ("BACKGROUND", (0, 0), (-1, -1), GREY_PALE),
-        ("LINEBEFORE", (0, 0), (0, -1), 3.5, NAVY),
-        ("TOPPADDING", (0, 0), (-1, -1), 12),
-        ("BOTTOMPADDING", (0, 0), (-1, -1), 12),
-        ("LEFTPADDING", (0, 0), (-1, -1), 14),
-        ("RIGHTPADDING", (0, 0), (-1, -1), 14),
-    ]))
-    story.append(bi_tbl)
+    # Key Takeaway Executive Callout Card on Cover (verbatim from Markdown)
+    if big_idea_raw:
+        big_idea_p = Paragraph(
+            f"<b>KEY TAKEAWAY</b><br/><br/>{md_inline_to_rl(big_idea_raw)}",
+            styles["quote"],
+        )
+        bi_tbl = Table([[big_idea_p]], colWidths=[pw - 44 * mm])
+        bi_tbl.setStyle(TableStyle([
+            ("BACKGROUND", (0, 0), (-1, -1), GREY_PALE),
+            ("LINEBEFORE", (0, 0), (0, -1), 3.5, NAVY),
+            ("TOPPADDING", (0, 0), (-1, -1), 12),
+            ("BOTTOMPADDING", (0, 0), (-1, -1), 12),
+            ("LEFTPADDING", (0, 0), (-1, -1), 14),
+            ("RIGHTPADDING", (0, 0), (-1, -1), 14),
+        ]))
+        story.append(bi_tbl)
 
     story.append(NextPageTemplate("portrait"))
     story.append(PageBreak())
 
     # --- PARSE MARKDOWN BODY (skip cover header lines up to "## Executive Summary") ---
-    start_idx = next(i for i, ln in enumerate(lines) if ln.startswith("## Executive Summary"))
     body_lines = lines[start_idx:]
 
     portrait_w = pw - 2 * margin

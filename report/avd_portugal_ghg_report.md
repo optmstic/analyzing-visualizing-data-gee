@@ -1,28 +1,26 @@
 # Portugal's Decarbonisation Ledger (1990–2024): Reallocating Transition Capital from Power to Transport and Non-CO₂
 
-**Course:** Analyzing and Visualizing Data (AVD), NOVA IMS  
-**Assigned Reader Persona:** Rui Mendes (47-year-old CEO, former auditor)  
-**Organisation Scenario:** LusoTransição Capital, S.A. (Lisbon, Portugal)  
+**Prepared For:** Rui Mendes (47-year-old CEO, former auditor)  
+**Organisation:** LusoTransição Capital, S.A. (Lisbon, Portugal)  
 **Data Release:** Eurostat `env_air_gge` (`ESTAT:ENV_AIR_GGE 1.0`), updated `02/06/2026` (`1990–2024`, unit: `kt / Mt CO₂e`)
 
 ---
 
-## Executive Summary & Big Idea
+## Executive Summary
 
-### Big Idea (One Sentence)
+### Key Takeaway
 > Because Portugal's coal phase-out has already delivered **61.4%** of its 2005–2024 gross emissions cut (**−34.48 Mt CO₂e**), further national progress is now constrained by stalled **Domestic Transport (35.2% of 2024 gross)**, elevated **non-CO₂ gases (29.7%, +9.8 pp above EU27)**, and **+7.42 Mt CO₂e** of volatile land-use emissions and off-balance-sheet international bunkers—requiring **Rui Mendes** to reallocate LusoTransição Capital's 2026–2030 mandate away from power generation toward fleet electrification, landfill and agricultural methane abatement, and strict full-scope carbon accounting.
 
-### Title-Only Story Check
-Reading **only** the five explanatory chart titles in Chapter 4 conveys the full executive narrative from context to call to action:
-1. **Context (Q1):** *Domestic Transport drives 35% of Portugal's gross emissions*
-2. **Tension (Q2):** *Coal phase-out drove 61% of Portugal's 34.5 Mt cut since 2005*
-3. **Aha Moment #1 (Q3):** *Non-CO₂ gases make up 30% of Portugal's gross emissions*
-4. **Aha Moment #2 (Q4):** *Forest emissions and excluded flights add 7.4 Mt above Portugal's gross total*
-5. **Call to Action (Q5):** *Portugal cut gross emissions 40%, ranking 6th across the EU27*
+### Key Findings
+1. **Sector Concentration (Q1):** *Domestic Transport drives 35% of Portugal's gross emissions*
+2. **Historical Driver (Q2):** *Coal phase-out drove 61% of Portugal's 34.5 Mt cut since 2005*
+3. **Gas Structure (Q3):** *Non-CO₂ gases make up 30% of Portugal's gross emissions*
+4. **Accounting Boundaries (Q4):** *Forest emissions and excluded flights add 7.4 Mt above Portugal's gross total*
+5. **EU27 Benchmark (Q5):** *Portugal cut gross emissions 40%, ranking 6th across the EU27*
 
 ---
 
-## Chapter 1 — Presentation of the Organisation and Problem Scenario
+## Chapter 1 — Organisation and Business Problem
 
 ### 1.1 Organisation Profile: LusoTransição Capital, S.A.
 **LusoTransição Capital, S.A.** is a Lisbon-based energy transition and green infrastructure investment firm managing a **€500 million Portuguese Decarbonisation Mandate (2026–2030)** backed by institutional pension funds and European development lenders. Historically, the firm deployed most of its capital into utility-scale wind, solar, and grid projects that helped accelerate Portugal's exit from coal-fired power generation.
@@ -62,9 +60,9 @@ Detailed column schemas and the complete mathematical audit log are documented i
 
 ---
 
-## Chapter 3 — Exploratory View ("The Field")
+## Chapter 3 — Exploratory Analysis
 
-Following the *Field* methodology ("plot before summarising"), we explored the audited data across **four dimensions**—time, geographies and statistical skew, data completeness, and a time × sector combination—before locking our explanatory questions.
+Before formulating strategic questions, the audited inventory was explored across **four dimensions**—time, geographies and statistical skew, data completeness, and a time × sector combination.
 
 ### 3.1 Dimension 1 — Time Trajectory (1990–2024)
 ![Portugal Gross GHG Emissions 1990–2024](../charts/exp_01_pt_timeline_boundaries.png)
@@ -96,9 +94,9 @@ The four exploratory findings directly generate five objective, data-answerable 
 
 ---
 
-## Chapter 4 — Explanatory View ("The Classroom")
+## Chapter 4 — Analytical Findings
 
-Every explanatory chart in this chapter adheres strictly to **IBCS minimalist visual standards** and **Rui Mendes's persona constraints**: unified house colours (**Navy `#1F3864`** for Portugal/focus, **Grey `#7F7F7F`/`#D9D9D9`** for context, **Charcoal `#262626`** for baselines/totals, and restrained **Amber `#D95F02`** exclusively for increases/risks), plain-English two-line IBCS headers with explicit units and periods, direct data labels with zero gridlines or detached legends, zero tables, zero heatmaps, zero 3D or donut charts, and exact mathematical reconciliation.
+Every chart in this chapter adheres strictly to **IBCS minimalist visual standards**: unified colours (**Navy `#1F3864`** for Portugal/focus, **Grey `#7F7F7F`/`#D9D9D9`** for context, **Charcoal `#262626`** for baselines/totals, and restrained **Amber `#D95F02`** exclusively for increases/risks), plain-English two-line headers with explicit units and periods, direct data labels with zero gridlines or detached legends, zero tables, zero heatmaps, zero 3D or donut charts, and exact mathematical reconciliation.
 
 ---
 
@@ -111,15 +109,15 @@ Every explanatory chart in this chapter adheres strictly to **IBCS minimalist vi
 
 ---
 
-### 4.2 Question 2 — Reconciling the 2005–2024 Reduction (Waterfall vs. Out-of-the-Box Slopegraph)
+### 4.2 Question 2 — Reconciling the 2005–2024 Reduction (Waterfall vs. Slopegraph)
 
 ![Portugal 2005 to 2024 Gross GHG Waterfall Bridge](../charts/fig_02_waterfall_pt_2005_2024.png)
 
 - **Answer:** Portugal reduced gross territorial emissions by **−34.48 Mt CO₂e (`−40.1%`)**, from **85.99 Mt in 2005** to **51.51 Mt in 2024**. The audit waterfall proves that **Power & Refining (`−21.19 Mt`, `−83.1%`)** single-handedly delivered **61.4%** of the entire net national reduction, driven by renewable deployment and the 2021 closures of the Sines and Pego coal plants. **Industry & Buildings** delivered a combined **−10.80 Mt** (`Manufacturing −4.77 Mt`, `Buildings −3.02 Mt`, `IPPU −3.01 Mt`). In stark contrast, **Domestic Transport fell only −1.84 Mt (`−9.2%`)** and **Waste & Agriculture fell just −1.28 Mt** (`Waste −1.15 Mt`, `Agriculture −0.03 Mt`, minor `−0.10 Mt`) across 19 years, while **Fugitive Fuels rose +0.62 Mt (`+98.6%`)**.
 - **Visual Choice Justification:** An **IBCS Vertical Waterfall Bridge** starting strictly at `0` is the canonical auditor's chart for variance analysis: dotted connector lines prove visually and arithmetically that `86.0 − 21.2 − 10.8 − 1.8 − 1.3 + 0.6 = 51.5 Mt`.
 
-#### Out-of-the-Box Alternative #1 (GC #8 — Same Q2 Data): Rank-Crossover Slopegraph
-![Out-of-the-Box #1: Rank-Crossover Slopegraph 2005 to 2024](../charts/fig_02b_ootb_slopegraph_pt_2005_2024.png)
+#### Alternative View (Same Q2 Data): Rank-Crossover Slopegraph
+![Rank-Crossover Slopegraph 2005 to 2024](../charts/fig_02b_ootb_slopegraph_pt_2005_2024.png)
 
 Using the **exact same five mutually exclusive sector groups and exact same totals (`85.99 Mt → 51.51 Mt`)**, the minimalist **Slopegraph** re-encodes the 2005–2024 shift as direct trajectories between two vertical rails:
 - **What is gained:** Immediately reveals the **structural rank crossover**—Power & Refining plunging diagonally from `25.5 Mt` to `4.3 Mt` (4th place), while nearly flat Domestic Transport (`19.9 → 18.1 Mt`) crosses above both Power and Industry & Buildings to become Portugal's **#1 emitter**, and Fugitive Fuels slopes visibly upward (`0.6 → 1.3 Mt`).
@@ -128,20 +126,20 @@ Using the **exact same five mutually exclusive sector groups and exact same tota
 
 ---
 
-### 4.3 Question 3 — Greenhouse Gas Composition (4-Slice Pie vs. Out-of-the-Box 10×10 Waffle)
+### 4.3 Question 3 — Greenhouse Gas Composition (4-Slice Pie vs. 10×10 Waffle)
 
 ![Portugal 2024 Gross GHG Gas Mix Pie Chart](../charts/fig_03_pie_pt_2024_gases.png)
 
 - **Answer:** **Carbon Dioxide (`CO₂`)** accounts for **70.3% (`36.22 Mt`)** of Portugal's 2024 gross emissions, leaving **29.7% (`15.28 Mt`)** in **non-CO₂ gases**: **Methane (`CH₄`, `9.93 Mt`, `19.3%`)**, **Nitrous Oxide (`N₂O`, `3.45 Mt`, `6.7%`)**, and **Fluorinated Gases (`1.90 Mt`, `3.7%`)**. All four groups reconcile with **`0.00 kt`** error to `51,507.09 kt`. Critically, Portugal's non-CO₂ share (`29.67%`) is **+9.8 percentage points higher** than the **EU27 average (`19.85%`: `80.15%` CO₂ vs. `19.85%` non-CO₂)**, reflecting Portugal's larger relative exposure to Waste landfills (`10.9%` of gross vs. `3.7%` in EU27) and Agriculture (`13.4%` vs. `11.9%`).
-- **Explicit Justification for the Pie Chart (GC #4.2):** Although pie charts are frequently misused with many slices or 3D distortion, a **2D pie chart is rigorously justified here** for three reasons: (1) it contains strictly **4 mutually exclusive parts summing to exactly 100.0%**; (2) it aligns directly with Rui Mendes's stated preference for pie charts on simple part-to-whole questions; and (3) ordering slices clockwise from 12 o'clock with direct `%` and `Mt` labels highlights a clean **70% CO₂ vs. 30% non-CO₂** strategic split at a glance.
+- **Explicit Justification for the Pie Chart:** Although pie charts are frequently misused with many slices or 3D distortion, a **2D pie chart is rigorously justified here** for three reasons: (1) it contains strictly **4 mutually exclusive parts summing to exactly 100.0%**; (2) it aligns directly with Rui Mendes's stated preference for pie charts on simple part-to-whole questions; and (3) ordering slices clockwise from 12 o'clock with direct `%` and `Mt` labels highlights a clean **70% CO₂ vs. 30% non-CO₂** strategic split at a glance.
 
-#### Out-of-the-Box Alternative #2 (GC #8 — Same Q3 Data): Paired 10×10 Audit Waffle Grids
-![Out-of-the-Box #2: Paired 10x10 Audit Waffle Grids PT vs EU27](../charts/fig_03b_ootb_waffle_pt_vs_eu27_gases.png)
+#### Alternative View (Same Q3 Data): Paired 10×10 Audit Waffle Grids
+![Paired 10x10 Audit Waffle Grids PT vs EU27](../charts/fig_03b_ootb_waffle_pt_vs_eu27_gases.png)
 
 Using the **exact same 2024 CO₂e gas shares** (Largest-Remainder rounded to exact `100` squares per entity, `1 square = 1%`), paired **10×10 Audit Waffle Grids** compare Portugal (`70` CO₂, `19` CH₄, `7` N₂O, `4` F-gases) side-by-side against the EU27 (`80` CO₂, `12` CH₄, `6` N₂O, `2` F-gases):
 - **What is gained:** Eliminates pie-angle perception error, turns shares into **countable 1% audit units**, and visually exposes Portugal's **+10-square (`+9.8 pp`) non-CO₂ gap** versus the EU27—a comparison two side-by-side pies cannot communicate cleanly.
 - **What is lost:** Integer-square rounding hides decimal precision (`6.7%` rounds to `7` squares; `3.7%` to `4` squares) and requires a wider canvas footprint.
-- **When the plain Pie wins:** When communicating a single entity's simple 70/30 composition inside a compact executive dashboard tile (such as Panel 3 of *The Page* in Chapter 5).
+- **When the plain Pie wins:** When communicating a single entity's simple 70/30 composition inside a compact executive dashboard tile (such as Panel 3 of the Executive Decision Canvas in Chapter 5).
 
 ---
 
@@ -167,7 +165,7 @@ Using the **exact same 2024 CO₂e gas shares** (Largest-Remainder rounded to ex
 
 ---
 
-### 4.6 Data Limits ("What the Data Cannot Answer" — GC #3.3)
+### 4.6 Data Limits ("What the Data Cannot Answer")
 To maintain audit-grade causal integrity, four structural limits of `env_air_gge` must be factored into LusoTransição Capital's investment decisions:
 1. **Territorial vs. Consumption Accounting:** Eurostat records emissions physically generated inside national borders; it excludes carbon embodied in imported manufactured goods or fuels (Scope 3 trade leakage).
 2. **No Economic or Activity Denominators Inside This File:** Without externally joined GDP, population, freight tonne-km, or tourist arrival statistics, inventory changes alone cannot separate true technological decarbonisation from macroeconomic contractions (such as the 2011–2013 Eurozone recession or 2020 COVID-19 lockdowns).
@@ -176,16 +174,16 @@ To maintain audit-grade causal integrity, four structural limits of `env_air_gge
 
 ---
 
-## Chapter 5 — The Page (Executive Decision Canvas)
+## Chapter 5 — Executive Decision Canvas
 
-Distinct from Chapter 4's question-by-question exhibits, **The Page** integrates the complete narrative onto a **single 16:9 IBCS screen** (`charts/the_page_executive_dashboard.png`) so that a busy CEO who views **only The Page** can verify reconciliation and act immediately. A complete Power BI Desktop (`.pbix`) implementation blueprint—including Star Schema wiring, Rui Mendes theme JSON, and audited DAX measures such as `[Audit Diff (kt)]`—is provided in `docs/powerbi_the_page_guide.md`.
+Distinct from Chapter 4's question-by-question exhibits, the **Executive Decision Canvas** integrates the complete narrative so that a busy CEO who views **only this canvas** can verify reconciliation and act immediately. A complete Power BI Desktop (`.pbix`) implementation blueprint—including Star Schema wiring, Rui Mendes theme JSON, and audited DAX measures such as `[Audit Diff (kt)]`—is provided in `docs/powerbi_the_page_guide.md`.
 
-![Chapter 5 — The Page: Portugal's Decarbonisation Ledger for CEO Rui Mendes](../charts/the_page_executive_dashboard.png)
+![Chapter 5 — Executive Decision Canvas: Portugal's Decarbonisation Ledger for CEO Rui Mendes](../charts/the_page_executive_dashboard.png)
 
-### 5.1 Design Architecture (7-Point Page Compliance)
-- **Z-Pattern & Layout A (KPI Strip First):** Top-left leads immediately with the four reconciled headline KPIs (`51.5 Mt` Gross, `35.2%` Domestic Transport, `29.7%` Non-CO₂, `+7.4 Mt` Off-Ledger Risk), each carrying a benchmark or share denominator.
+### 5.1 Design Architecture
+- **KPI Strip First:** Top-left leads immediately with the four reconciled headline KPIs (`51.5 Mt` Gross, `35.2%` Domestic Transport, `29.7%` Non-CO₂, `+7.4 Mt` Off-Ledger Risk), each carrying a benchmark or share denominator.
 - **Three Unique, Non-Redundant Visuals:** Row 2 combines Rui Mendes's two preferred part-to-whole forms (**Treemap** + **4-Slice Gas Pie**) flanking his auditor's **2005 → 2024 Waterfall Bridge**. Zero tables, zero heatmaps, zero detached legends, and zero scrolling.
-- **Zero-Tolerance Cross-Page Reconciliation:** Every single percentage and subtotal matches across cards, charts, and actions (`35.2%` Transport in Card #2, Treemap, and Action A; `29.7%` Non-CO₂ = `19.3% + 6.7% + 3.7%` and `+9.8 pp` vs. EU27 in Card #3 and Action B; `86.0 − 21.2 − 10.8 − 1.8 − 0.7 = 51.5 Mt` in Waterfall; `51.5 + 0.6 + 6.8 = 58.9 Mt` in Card #4 and Action C).
+- **Zero-Tolerance Cross-Visual Reconciliation:** Every single percentage and subtotal matches across cards, charts, and actions (`35.2%` Transport in Card #2, Treemap, and Action A; `29.7%` Non-CO₂ = `19.3% + 6.7% + 3.7%` and `+9.8 pp` vs. EU27 in Card #3 and Action B; `86.0 − 21.2 − 10.8 − 1.8 − 0.7 = 51.5 Mt` in Waterfall; `51.5 + 0.6 + 6.8 = 58.9 Mt` in Card #4 and Action C).
 
 ### 5.2 Actionable Recommendations for CEO Rui Mendes (2026–2030 Mandate)
 - **Recommendation A — Pivot CapEx from Power to Domestic Transport `[Findings 1 & 2]`:** Because Power & Refining has already fallen **−83.1%** to just **8.4%** of gross emissions, utility generation can no longer drive portfolio carbon returns. Reallocate the core share of LusoTransição Capital's €500M mandate toward commercial fleet electrification, heavy-duty charging corridors, and rail freight shifting—targeting the **18.1 Mt (`35.2%`)** transport block that declined only `−9.2%` in 19 years.
@@ -203,7 +201,7 @@ This analysis protects **LusoTransição Capital, S.A.** from fighting the last 
 1. **Eurostat Hierarchical Double-Counting:** Raw `src_crf` rows mix parent totals and leaf sectors. Resolved by building an automated Star Schema pipeline (`scripts/03_build_powerbi_star_schema.py`) with strictly mutually exclusive leaf codes and hard `assert diff < 0.05 kt` reconciliation guards.
 2. **Distinguishing Missingness from Zero (`Empty is not zero`):** `9.81%` of raw observations and `26.5%` of PT 2024 CRF codes are empty (`NaN`), distinct from true reported zeros (`6.6%`). Resolved by preserving `NaN` values explicitly and documenting the full `111 + 44 + 11 = 166` audit trail.
 3. **Eliminating Visual Clutter Through IBCS Simplification:** Early chart iterations packed multi-panel layouts, all 27 EU countries, overlapping trend lines, and boxed callout paragraphs onto single canvases—creating cognitive overload. Adopting strict **minimalist IBCS** (1 visual = 1 idea, ≤8 items per chart, plain-English two-line headers, crisp zero-baselines, zero floating text boxes) transformed every exhibit into a 3-second executive read.
-4. **Cross-Page Rounding Reconciliation:** Visual inspection of *The Page* caught a `0.1 pp` discrepancy between KPI Card #3 (`+9.8 pp` computed from unrounded `29.67% − 19.85%`) and Recommendation B (`+9.9 pp` from rounded `29.7 − 19.8`). Resolved programmatically so every number across the notebook, charts, and *The Page* reconciles identically (`+9.8 pp`).
+4. **Cross-Visual Rounding Reconciliation:** Visual inspection of the Executive Decision Canvas caught a `0.1 pp` discrepancy between KPI Card #3 (`+9.8 pp` computed from unrounded `29.67% − 19.85%`) and Recommendation B (`+9.9 pp` from rounded `29.7 − 19.8`). Resolved programmatically so every number across the notebook, charts, and canvas reconciles identically (`+9.8 pp`).
 
 ### 6.3 Critical Self-Assessment and Next Steps
 Did this project solve Rui Mendes's business need? **Yes—at the strategic sector-prioritisation level.** Rui Mendes now has an audit-verified, zero-double-counting evidence base proving *where* capital should shift and *which* accounting traps to avoid. However, consistent with the data limits in Section 4.6, this inventory alone cannot price individual investment deals. The immediate Phase 2 extension is to join these audited sector ledgers with **INE Portuguese GDP and fleet-age statistics** and **marginal abatement cost benchmarks (`€ / t CO₂e`)** to build a deal-level investment scoring model.
@@ -212,7 +210,7 @@ Did this project solve Rui Mendes's business need? **Yes—at the strategic sect
 
 ## Appendices (Reference Tables & Technical Audit Trail)
 
-*(In compliance with Rui Mendes's persona preference, detailed reference tables are placed strictly in Appendices rather than the Explanatory View or The Page.)*
+*(In line with Rui Mendes's executive audit preferences, detailed reference tables are placed strictly in Appendices rather than the analytical chapters or Executive Decision Canvas.)*
 
 ### Appendix A — Power BI Star Schema Data Dictionary (`data/powerbi/`)
 

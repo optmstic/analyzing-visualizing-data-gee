@@ -178,7 +178,7 @@ def build_fig_02b_ootb():
         fig,
         message="Power plunged from top emitter to 4th, leaving Transport as #1",
         subtitle="Portugal  ·  Sector emissions ranking shift (Mt CO₂e)  ·  2005 to 2024",
-        footer="Source: Eurostat env_air_gge (02/06/2026)  ·  Out-of-the-Box #1 (same Q2 data as Waterfall); 5 groups sum to 86.0 → 51.5 Mt.",
+        footer="Source: Eurostat env_air_gge (02/06/2026)  ·  Alternative view of Q2 Waterfall data; 5 groups sum to 86.0 → 51.5 Mt.",
     )
     save_chart(fig, os.path.join(CHART_DIR, "fig_02b_ootb_slopegraph_pt_2005_2024.png"))
 
@@ -373,7 +373,7 @@ def build_fig_03b_ootb():
         fig,
         message="Portugal has 10 percentage points more non-CO₂ emissions than the EU27",
         subtitle="Portugal vs. EU27  ·  Gross GHG gas mix (1 square = 1%)  ·  2024",
-        footer="Source: Eurostat env_air_gge (02/06/2026)  ·  Out-of-the-Box #2 (same Q3 data as Pie Chart); 100 squares per grid.",
+        footer="Source: Eurostat env_air_gge (02/06/2026)  ·  Alternative view of Q3 Pie Chart data; 100 squares per grid.",
     )
     save_chart(fig, os.path.join(CHART_DIR, "fig_03b_ootb_waffle_pt_vs_eu27_gases.png"))
 
