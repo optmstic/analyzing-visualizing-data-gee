@@ -1,9 +1,8 @@
 # Portugal's Decarbonisation Ledger (1990–2024): Reallocating Transition Capital from Power to Transport and Non-CO₂
 
-**Course:** Analyzing and Visualizing Data (AVD) — Fall Semester 2026/2027, NOVA IMS  
+**Course:** Analyzing and Visualizing Data (AVD), NOVA IMS  
 **Assigned Reader Persona:** Rui Mendes (47-year-old CEO, former auditor)  
 **Organisation Scenario:** LusoTransição Capital, S.A. (Lisbon, Portugal)  
-**Group Members:** `[Student Name 1 — Student ID]` · `[Student Name 2 — Student ID]` · `[Student Name 3 — Student ID]`  
 **Data Release:** Eurostat `env_air_gge` (`ESTAT:ENV_AIR_GGE 1.0`), updated `02/06/2026` (`1990–2024`, unit: `kt / Mt CO₂e`)
 
 ---
