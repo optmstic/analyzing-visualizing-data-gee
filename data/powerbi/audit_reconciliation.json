@@ -1,0 +1,16 @@
+{
+  "dataset": "Eurostat env_air_gge (ESTAT:ENV_AIR_GGE 1.0)",
+  "last_update": "02/06/26 23:00:00",
+  "period": "1990-2024",
+  "unit": "kt CO2e (THS_T)",
+  "pt_2024_gross_reported_kt": 51507.09,
+  "pt_2024_gross_leaf_sum_kt": 51507.1,
+  "pt_2024_gross_diff_kt": 0.01,
+  "pt_2024_lulucf_kt": 633.07,
+  "pt_2024_net_reported_kt": 52140.16,
+  "pt_2024_net_diff_kt": 0.0,
+  "pt_2024_gas_sum_kt": 51507.09,
+  "pt_2024_gas_diff_kt": 0.0,
+  "pt_2024_bunkers_memo_kt": 6791.2,
+  "status": "PASSED_ALL_AUDITOR_CHECKS"
+}

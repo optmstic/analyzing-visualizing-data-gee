@@ -1,0 +1,22 @@
+[project]
+name = "avd-gee-project"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.6.7",
+    "matplotlib>=3.11.2",
+    "nbformat>=5.11.1",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.2",
+    "reportlab>=5.1.3",
+    "squarify>=0.4.5",
+]
+
+[project.scripts]
+avd-gee-project = "avd_gee_project:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"

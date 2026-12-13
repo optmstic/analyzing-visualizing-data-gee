@@ -1,0 +1,14 @@
+src_crf,sector_name,sector_group,accounting_scope,sort_order,is_focus_pt_2024
+CRF1A3,Domestic Transport,Energy,Gross Territorial,1,True
+CRF3,Agriculture,Agriculture,Gross Territorial,2,False
+CRF1A2,Manufacturing & Construction,Energy,Gross Territorial,3,False
+CRF5,Waste Management,Waste,Gross Territorial,4,False
+CRF2,Industrial Processes (IPPU),Industrial Processes,Gross Territorial,5,False
+CRF1A1,Energy Industries (Power/Refining),Energy,Gross Territorial,6,False
+CRF1A4,Buildings & Other Combustion,Energy,Gross Territorial,7,False
+CRF1B,Fugitive Emissions from Fuels,Energy,Gross Territorial,8,False
+CRF_INDCO2,Indirect CO2,Other,Gross Territorial,9,False
+CRF1A5,Other Energy Combustion,Energy,Gross Territorial,10,False
+CRF4,LULUCF (Land Use & Forestry),LULUCF,LULUCF (Net Adjustment),11,False
+CRF1D1A,International Aviation (Memo),International Bunkers,Memo (Off-Balance-Sheet),12,False
+CRF1D1B,International Maritime (Memo),International Bunkers,Memo (Off-Balance-Sheet),13,False
