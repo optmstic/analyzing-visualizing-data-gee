@@ -1,6 +1,6 @@
 # Portugal's Decarbonisation Ledger (1990–2024)
 
-**NOVA IMS — Analyzing and Visualizing Data (AVD 2026/2027)**  
+**NOVA IMS — Analyzing and Visualizing Data**  
 **Reader Persona:** a CEO, former statutory auditor — *"Do the parts make the whole?"*)  
 **Dataset:** Eurostat `env_air_gge` (`ESTAT:ENV_AIR_GGE 1.0`, updated `02/06/2026`, `1990–2024`, `kt / Mt CO₂e`)
 
