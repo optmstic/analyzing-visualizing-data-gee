@@ -64,7 +64,7 @@ Detailed column schemas and the complete mathematical audit log are documented i
 
 ## Chapter 3 — Exploratory View ("The Field")
 
-Following the AVD *Field* methodology ("plot before summarising"), we explored the audited data across **four dimensions**—time, geographies and statistical skew, data completeness, and a time × sector combination—before locking our explanatory questions.
+Following the *Field* methodology ("plot before summarising"), we explored the audited data across **four dimensions**—time, geographies and statistical skew, data completeness, and a time × sector combination—before locking our explanatory questions.
 
 ### 3.1 Dimension 1 — Time Trajectory (1990–2024)
 ![Portugal Gross GHG Emissions 1990–2024](../charts/exp_01_pt_timeline_boundaries.png)
